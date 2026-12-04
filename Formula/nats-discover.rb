@@ -5,21 +5,21 @@
 class NatsDiscover < Formula
   desc "CLI tool to discover NATS services using the nats-service framework"
   homepage "https://github.com/transactrx/nats-service"
-  version "1.5.0"
+  version "1.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/transactrx/nats-service/releases/download/v1.5.0/nats-discover_1.5.0_darwin_amd64.tar.gz"
-      sha256 "6802f20bff12188974d02e760e55551e5d3c1dceeaf3a4ec0dafeafec1bbf896"
+      url "https://github.com/transactrx/nats-service/releases/download/v1.6.0/nats-discover_1.6.0_darwin_amd64.tar.gz"
+      sha256 "4b66e24eec5866de560d8c3ad15b2f85bdd022d43275af269df94734e452d044"
 
       define_method(:install) do
         bin.install "nats-discover"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/transactrx/nats-service/releases/download/v1.5.0/nats-discover_1.5.0_darwin_arm64.tar.gz"
-      sha256 "2ab20f656e719bc8650fef28f3ce35d7dc16f770a9129ee019cbaa3a6883fc73"
+      url "https://github.com/transactrx/nats-service/releases/download/v1.6.0/nats-discover_1.6.0_darwin_arm64.tar.gz"
+      sha256 "23745ec3dcfa7da9c421a5b8623707cde05f5d1eedd9c8d683dcfa4ecef82f63"
 
       define_method(:install) do
         bin.install "nats-discover"
@@ -29,15 +29,15 @@ class NatsDiscover < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/transactrx/nats-service/releases/download/v1.5.0/nats-discover_1.5.0_linux_amd64.tar.gz"
-      sha256 "e7b807a06a6b2a747f150df3d58cf3d146b3f6ad67b6928ca71ebdc54926fca8"
+      url "https://github.com/transactrx/nats-service/releases/download/v1.6.0/nats-discover_1.6.0_linux_amd64.tar.gz"
+      sha256 "674350b2dadb096b068d0105540c0ab6a8043ff273d5205496a4b48b1593d3e3"
       define_method(:install) do
         bin.install "nats-discover"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/transactrx/nats-service/releases/download/v1.5.0/nats-discover_1.5.0_linux_arm64.tar.gz"
-      sha256 "418fd427a4d45491755789991ddcd43ee59c82738f8ea42d02607b37e20a54fa"
+      url "https://github.com/transactrx/nats-service/releases/download/v1.6.0/nats-discover_1.6.0_linux_arm64.tar.gz"
+      sha256 "8180ff6ec0d97cae9c95e2b60a0ad053f7b9c5f32d44d98a0b0d186fd3a24b3b"
       define_method(:install) do
         bin.install "nats-discover"
       end
