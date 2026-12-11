@@ -5,21 +5,21 @@
 class NatsAgents < Formula
   desc "CLI to discover and drive NATS Agent Protocol agents and network tools"
   homepage "https://github.com/transactrx/nats-agent"
-  version "0.9.0"
+  version "0.10.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/transactrx/nats-agent/releases/download/v0.9.0/nats-agents_0.9.0_darwin_amd64.tar.gz"
-      sha256 "cf00e9d5c2770bae485e841a7d10d4e63f61793f73de0edd842fda20378d4cec"
+      url "https://github.com/transactrx/nats-agent/releases/download/v0.10.0/nats-agents_0.10.0_darwin_amd64.tar.gz"
+      sha256 "c5a93587e95499dc683087543d40c093a36dd58b84c6be72d4bbe85cb11d3e60"
 
       define_method(:install) do
         bin.install "nats-agents"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/transactrx/nats-agent/releases/download/v0.9.0/nats-agents_0.9.0_darwin_arm64.tar.gz"
-      sha256 "f054644af45d70219a359ed8cbb3c6c427b954e15a14ce6a1c07ca3f695c3ef0"
+      url "https://github.com/transactrx/nats-agent/releases/download/v0.10.0/nats-agents_0.10.0_darwin_arm64.tar.gz"
+      sha256 "3e98675e5f24908245cc4768703a2d555b41fb09a36ea79b649022f8a4b0e2e5"
 
       define_method(:install) do
         bin.install "nats-agents"
@@ -29,15 +29,15 @@ class NatsAgents < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/transactrx/nats-agent/releases/download/v0.9.0/nats-agents_0.9.0_linux_amd64.tar.gz"
-      sha256 "b2c17cc3b69cfb05e12ba303e44753aa349a69881ad2156ac49162ac85b2beb1"
+      url "https://github.com/transactrx/nats-agent/releases/download/v0.10.0/nats-agents_0.10.0_linux_amd64.tar.gz"
+      sha256 "4c090b54bfabef9ae7604d60876bd8e7728f4763c1fff3778dd8534e05ff0804"
       define_method(:install) do
         bin.install "nats-agents"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/transactrx/nats-agent/releases/download/v0.9.0/nats-agents_0.9.0_linux_arm64.tar.gz"
-      sha256 "308c6056929700718a15648bec85f33533726e4a7a8aef34210ee075e59750c7"
+      url "https://github.com/transactrx/nats-agent/releases/download/v0.10.0/nats-agents_0.10.0_linux_arm64.tar.gz"
+      sha256 "32c60d00fc32100bd211133d511a71faf3e61f2bdd12071e377c475bbcbd70df"
       define_method(:install) do
         bin.install "nats-agents"
       end
