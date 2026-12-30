@@ -9,6 +9,7 @@ cask "rscoder-dev" do
 
   depends_on arch: :arm64
   depends_on macos: :ventura
+  depends_on cask: "session-manager-plugin"
 
   app "RSCoder Dev.app"
   binary "#{appdir}/RSCoder Dev.app/Contents/MacOS/rscoder", target: "rscoder-dev"
