@@ -1,6 +1,6 @@
 cask "rscoder-dev" do
-  version "0.1.14"
-  sha256 "623722324bfd7a1ebc2376427c8aa1fd48689d40473b9778f5b7169ca79fbcb0"
+  version "0.1.15"
+  sha256 "88dec5992bcbe06af196c16ac7ff124a6231355a5ac15cda3b3f816dd925afaf"
 
   url "https://github.com/transactrx/homebrew-tap/releases/download/rscoder-dev-v#{version}/RSCoder-Dev-#{version}-arm64.zip"
   name "RSCoder Dev"
